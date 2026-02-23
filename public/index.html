@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kodbank - Modern Banking</title>
+    <meta name="description" content="Kodbank - Experience modern, fast and secure banking.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="animated-bg text-light">
+    <!-- Floating Background Animations -->
+    <div class="background-animations">
+        <div class="floating-symbol fs-1">₹</div>
+        <div class="floating-symbol fs-2">%</div>
+        <div class="floating-symbol fs-3"><i class="fa-solid fa-chart-line"></i></div>
+        <div class="floating-symbol fs-4">Kodbank</div>
+        <div class="floating-symbol fs-5">₹</div>
+        <div class="floating-symbol fs-6"><i class="fa-solid fa-shield-halved"></i></div>
+        <div class="floating-symbol fs-7">Secure</div>
+        <div class="floating-symbol fs-8">₹</div>
+    </div>
+    <div class="glass-container fade-in">
+        <h1 class="brand-title">Kodbank</h1>
+
+        <div class="tabs">
+            <button class="tab-btn active" id="tab-login" onclick="switchTab('login')">Login</button>
+            <button class="tab-btn" id="tab-register" onclick="switchTab('register')">Register</button>
+        </div>
+
+        <!-- Login Form -->
+        <form id="loginForm" class="auth-form active-form">
+            <div class="input-group">
+                <input type="text" id="loginUsername" required placeholder=" ">
+                <label for="loginUsername">Username</label>
+            </div>
+            <div class="input-group">
+                <input type="password" id="loginPassword" required placeholder=" ">
+                <label for="loginPassword">Password</label>
+            </div>
+            <button type="submit" class="btn-primary" id="loginBtn">
+                <span class="btn-text">Log In</span>
+                <span class="spinner hidden"></span>
+            </button>
+            <div id="loginError" class="error-msg"></div>
+        </form>
+
+        <!-- Register Form -->
+        <form id="registerForm" class="auth-form hidden-form">
+            <div class="input-group">
+                <input type="text" id="regUsername" required placeholder=" ">
+                <label for="regUsername">Username</label>
+            </div>
+            <div class="input-group">
+                <input type="email" id="regEmail" required placeholder=" ">
+                <label for="regEmail">Email</label>
+            </div>
+            <div class="input-group">
+                <input type="password" id="regPassword" required placeholder=" ">
+                <label for="regPassword">Password</label>
+            </div>
+            <div class="input-group">
+                <input type="text" id="regPhone" placeholder=" ">
+                <label for="regPhone">Phone (Optional)</label>
+            </div>
+            <button type="submit" class="btn-primary" id="registerBtn">
+                <span class="btn-text">Sign Up</span>
+                <span class="spinner hidden"></span>
+            </button>
+            <div id="registerError" class="error-msg"></div>
+        </form>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

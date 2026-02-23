@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kodbank - Dashboard</title>
+    <meta name="description" content="Your Kodbank personal dashboard.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Confetti JS -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body class="animated-bg text-light dashboard-body fade-in">
+    <nav class="navbar glass-nav slide-down">
+        <h2 class="brand-title-small">Kodbank</h2>
+        <div class="nav-links">
+            <span id="welcomeMsg" class="welcome-text">Loading...</span>
+            <button id="logoutBtn" class="btn-secondary">Logout</button>
+        </div>
+    </nav>
+
+    <div class="dashboard-layout">
+        <!-- Left Column: Virtual Card & Quick Actions -->
+        <div class="left-column">
+            <div class="virtual-card floating-subtle">
+                <div class="card-header">
+                    <span class="card-type">Premium Debit</span>
+                    <i class="fa-brands fa-cc-visa card-logo"></i>
+                </div>
+                <div class="card-chip"></div>
+                <div class="card-balance-section">
+                    <p class="balance-label">Available Balance</p>
+                    <div class="balance-display-card">
+                        <span id="balanceAmount" class="blur-text">₹ **.***</span>
+                        <button id="toggleBalanceBtn" class="icon-btn" title="Show Balance">
+                            <i class="fa-solid fa-eye" id="eyeIcon"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <span class="card-number">**** **** **** 1234</span>
+                    <span class="card-expiry">12/28</span>
+                </div>
+            </div>
+
+            <div class="quick-actions glass-panel">
+                <h3>Quick Actions</h3>
+                <div class="action-grid">
+                    <button class="action-btn" onclick="alert('Transfer feature coming soon!')">
+                        <div class="action-icon"><i class="fa-solid fa-money-bill-transfer"></i></div>
+                        <span>Transfer</span>
+                    </button>
+                    <button class="action-btn" onclick="alert('Scan & Pay coming soon!')">
+                        <div class="action-icon"><i class="fa-solid fa-qrcode"></i></div>
+                        <span>Scan</span>
+                    </button>
+                    <button class="action-btn" onclick="alert('Bill Payments coming soon!')">
+                        <div class="action-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                        <span>Bills</span>
+                    </button>
+                    <button class="action-btn" onclick="alert('Top Up feature coming soon!')">
+                        <div class="action-icon"><i class="fa-solid fa-wallet"></i></div>
+                        <span>Top Up</span>
+                    </button>
+                </div>
+            </div>
+            <div id="dashboardError" class="error-msg mt-3"></div>
+        </div>
+
+        <!-- Right Column: Recent Transactions -->
+        <div class="right-column">
+            <div class="transactions-panel glass-panel">
+                <div class="panel-header">
+                    <h3>Recent Transactions</h3>
+                    <button class="text-btn">View All</button>
+                </div>
+                <div class="transaction-list" id="transactionList">
+                    <!-- Transactions will be injected here via JS -->
+                    <div class="loading-state">
+                        <div class="spinner inline-spinner"></div>
+                        <span>Loading transactions...</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+
+</html>
